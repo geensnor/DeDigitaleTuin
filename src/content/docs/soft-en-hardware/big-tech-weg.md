@@ -18,6 +18,7 @@ Alternatieve alternatieven dus.
 | ---------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
 | [https://european-alternatives.eu/](https://european-alternatives.eu/)                         | Site met Europeese alternatieven voor diensten uit de VS. |
 | [https://www.opensourcealternative.to/](https://www.opensourcealternative.to/)                 | Site met Open Source alternatieven voor gesloten software |
+| [Altworthy](https://altworthy.com/)                                                            | Vergelijk per dienst de eigenaar, prijs en licentie.      |
 | [Lijst op Gathering of Tweakers](https://gathering.tweakers.net/forum/list_messages/2285628/0) | Lijst van Tweakers                                        |
 | [En een lijst van een Tweakers user Cambionn](https://gitlab.com/cambionn-random/altlist)      | Een super lange lijst met allerlei toffe alternatieven    |
 | [Privacy guides](https://www.privacyguides.org/en/)                                            | Engelse lijst van Privacy guides. Tip                     |
