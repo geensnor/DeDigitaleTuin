@@ -20,7 +20,7 @@ jobs:
       - name: Checkout your repository using git
         uses: actions/checkout@v4
       - name: Install, build, and upload your site
-        uses: withastro/action@v2
+        uses: withastro/action@v6
       - name: FTP-Deploy-Action
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:

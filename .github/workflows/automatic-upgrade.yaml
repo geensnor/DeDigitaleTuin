@@ -27,7 +27,7 @@ jobs:
         run: npm update
 
       - name: Install and build
-        uses: withastro/action@v2
+        uses: withastro/action@v6
 
       - name: PR Changes
         uses: peter-evans/create-pull-request@v8
