@@ -461,7 +461,7 @@
     "datum": "april 2026",
     "schandaal": "Meta overweegt stopzetting financiering eigen toezichtsraad.",
     "bron": "Tweakers",
-    "url": "https://tweakers.net/nieuws/246430/meta-overweegt-stopzetten-van-financiering-oversight-board-na-2028.html?utm_source=dlvr.it&utm_medium=mastodon"
+    "url": "https://tweakers.net/nieuws/246430/meta-overweegt-stopzetten-van-financiering-oversight-board-na-2028.html"
   },
   {
     "datum": "maart 2026",
@@ -818,7 +818,7 @@
     "datum": "mei 2025",
     "schandaal": "Meta dreigt zich terug te trekken uit Nigeria als ze een boete krijgen wegens privacy schending.",
     "bron": "Slashdot",
-    "url": "https://tech.slashdot.org/story/25/05/13/2226214/meta-threatens-to-pull-facebook-and-instagram-out-of-nigeria-over-290-million-fine?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+    "url": "https://tech.slashdot.org/story/25/05/13/2226214/meta-threatens-to-pull-facebook-and-instagram-out-of-nigeria-over-290-million-fine"
   },
   {
     "datum": "mei 2025",
@@ -1668,5 +1668,11 @@
     "schandaal": "Facebook app Android lekt telefoonnummer gebruiker",
     "bron": "nu.nl",
     "url": "https://www.nu.nl/apps/3513301/facebook-app-android-lekt-telefoonnummer-gebruiker.html"
+  },
+  {
+    "datum": "mei 2010",
+    "schandaal": "Mark Zuckerberg noemt gebruikers Facebook \"dumb fucks\"",
+    "bron": "Businnes Insider",
+    "url": "https://www.businessinsider.com/well-these-new-zuckerberg-ims-wont-help-facebooks-privacy-problems-2010-5"
   }
 ]
