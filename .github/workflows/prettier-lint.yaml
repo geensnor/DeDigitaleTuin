@@ -19,6 +19,6 @@ jobs:
         with:
           prettier_options: --write **/*.{js,md,mdx,json}
       - name: Markdown Lint
-        uses: DavidAnson/markdownlint-cli2-action@v15
+        uses: DavidAnson/markdownlint-cli2-action@v25
         with:
           config: .markdownlint-cli2.yaml
