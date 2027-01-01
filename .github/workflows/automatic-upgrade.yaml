@@ -30,7 +30,7 @@ jobs:
         uses: withastro/action@v2
 
       - name: PR Changes
-        uses: peter-evans/create-pull-request@v6
+        uses: peter-evans/create-pull-request@v8
         with:
           branch: upgrade-astro
           commit-message: 'Astro update'
