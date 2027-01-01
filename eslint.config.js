@@ -4,6 +4,8 @@ import tseslint from "typescript-eslint";
 import json from "@eslint/json";
 import { defineConfig } from "eslint/config";
 import astro from "eslint-plugin-astro";
+import noUtm from "./eslint-plugin-no-utm.js";
+import markdown from "@eslint/markdown";
 
 export default defineConfig([
   {
@@ -24,9 +26,16 @@ export default defineConfig([
   },
   {
     files: ["**/*.json"],
-    plugins: { json },
     language: "json/json",
     extends: ["json/recommended"],
+    plugins: { json, "no-utm": noUtm },
+    rules: { "no-utm/no-utm": "error" },
+  },
+  {
+    files: ["**/*.md"],
+    extends: ["markdown/recommended"],
+    plugins: { markdown, "no-utm": noUtm },
+    rules: { "no-utm/no-utm": "error" },
   },
   {
     files: ["**/*.astro"],
